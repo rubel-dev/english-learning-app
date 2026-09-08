@@ -8,6 +8,7 @@ from app.modules.reading import models as reading_models
 from app.modules.users import models as user_models
 from app.modules.vocabulary import models as vocabulary_models
 from app.modules.writing import models as writing_models
+from app.modules.speaking import models as speaking_models
 from alembic import context
 from app.core.config import settings
 # this is the Alembic Config object, which provides

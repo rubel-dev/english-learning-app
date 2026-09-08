@@ -6,3 +6,4 @@
 6. llm call reading side race condition and transaction performane issue hole advance concept apply like state, granular locking
 7. for review we return all vocabulary now but in future use pagination
 8. for writing response some validation need like schame validation in the explanation and we need to change the correct prompt style
+9. checking the selcted answer and correted marks there can be used using for loop or generator but for performance we need to change it to dictionary mapping

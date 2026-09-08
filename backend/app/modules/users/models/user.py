@@ -35,7 +35,11 @@ class User(Base):
         nullable=False,
         default='A1'
     )
-   
+    is_available_for_speaking: Mapped[bool] = mapped_column(
+        default=False,
+        nullable=False,
+    )
+    
     created_at: Mapped[datetime] = mapped_column(
         DateTime(timezone=True),
         server_default=func.now(),
